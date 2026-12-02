@@ -1,15 +1,15 @@
 {
-  "run_timestamp_utc": "2026-12-01T10:08:41.431409+00:00",
+  "run_timestamp_utc": "2026-12-02T17:00:50.882897+00:00",
   "status": "success",
-  "as_of_date": "2026-11-30 00:00:00",
+  "as_of_date": "2026-12-01 00:00:00",
   "strategy_name": "lc_reversal",
-  "universe_size": 504,
+  "universe_size": 505,
   "signals_count": {
-    "1d": 4,
-    "5d": 4,
-    "20d": 4
+    "1d": 2,
+    "5d": 2,
+    "20d": 2
   },
-  "canary_count": 502,
+  "canary_count": 503,
   "data_fresh": true,
-  "dashboard_path": "reports/dashboard_20261130.png"
+  "dashboard_path": "reports/dashboard_20261201.png"
 }
