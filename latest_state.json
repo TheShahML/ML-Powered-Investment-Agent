@@ -1,6 +1,6 @@
 {
   "as_of_date": "2026-01-27",
-  "last_updated_utc": "2026-12-12T11:26:00.049608Z",
+  "last_updated_utc": "2026-12-14T09:24:17.274148Z",
   "rebalance": {
     "last_rebalance_date": "2026-01-28T00:00:00",
     "next_rebalance_date": "2026-02-17T00:00:00",
@@ -10,25 +10,25 @@
   "models": {
     "active_model": null,
     "candidate_model": {
-      "version": "multi_strategy_20261204",
+      "version": "multi_strategy_20261211",
       "strategy_type": "simple",
-      "trained_date": "2026-12-04T00:00:00",
-      "backtest_sharpe": 0.8754278034008192,
-      "backtest_cagr": 0.13238230474243484,
-      "backtest_maxdd": -0.13118092033507214,
-      "approved_for_next_rebalance": false,
+      "trained_date": "2026-12-11T00:00:00",
+      "backtest_sharpe": 1.6547086053805313,
+      "backtest_cagr": 0.2813438800608614,
+      "backtest_maxdd": -0.10330232080945485,
+      "approved_for_next_rebalance": true,
       "promotion_gate": {
         "sharpe_margin_required": 0.2,
         "maxdd_tolerance": 0.05,
-        "best_baseline_sharpe": 0.6976703455571704,
-        "candidate_sharpe": 0.8754278034008192,
-        "sharpe_margin_achieved": 0.17775745784364871,
-        "sharpe_pass": false,
-        "best_baseline_maxdd": -0.11243576031095912,
-        "candidate_maxdd": -0.13118092033507214,
-        "maxdd_diff": 0.018745160024113028,
+        "best_baseline_sharpe": 0.38828908045621874,
+        "candidate_sharpe": 1.6547086053805313,
+        "sharpe_margin_achieved": 1.2664195249243126,
+        "sharpe_pass": true,
+        "best_baseline_maxdd": -0.11243576031095921,
+        "candidate_maxdd": -0.10330232080945485,
+        "maxdd_diff": -0.009133439501504359,
         "maxdd_pass": true,
-        "overall_pass": false
+        "overall_pass": true
       }
     }
   },
@@ -54,17 +54,17 @@
     "best": "simple",
     "results": {
       "simple": {
-        "sharpe": 0.8754278034008192,
-        "cagr": 0.13238230474243484,
-        "maxdd": -0.13118092033507214
+        "sharpe": 1.6547086053805313,
+        "cagr": 0.2813438800608614,
+        "maxdd": -0.10330232080945485
       },
       "pure_momentum": {
-        "sharpe": -0.19484460425053282,
-        "cagr": -0.1669709018789205,
-        "maxdd": -0.29264132487147515
+        "sharpe": 0.2936083853403577,
+        "cagr": 0.036722196466265844,
+        "maxdd": -0.2701158994174185
       }
     },
-    "last_comparison_date": "2026-12-04T00:00:00"
+    "last_comparison_date": "2026-12-11T00:00:00"
   },
   "shadow_portfolios": {
     "ml": {
