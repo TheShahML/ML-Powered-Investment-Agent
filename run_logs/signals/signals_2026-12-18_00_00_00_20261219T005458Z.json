@@ -1,0 +1,15 @@
+{
+  "run_timestamp_utc": "2026-12-19T00:54:58.877945+00:00",
+  "status": "success",
+  "as_of_date": "2026-12-18 00:00:00",
+  "strategy_name": "lc_reversal",
+  "universe_size": 1253,
+  "signals_count": {
+    "1d": 3,
+    "5d": 3,
+    "20d": 3
+  },
+  "canary_count": 1234,
+  "data_fresh": true,
+  "dashboard_path": "reports/dashboard_20261218.png"
+}
